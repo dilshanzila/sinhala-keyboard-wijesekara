@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="KeyboardTheme">
+        <attr name="keyboardBackground" format="color|reference" />
+        <attr name="keyBackground" format="color|reference" />
+        <attr name="keyBackgroundPressed" format="color|reference" />
+        <attr name="keyTextColor" format="color|reference" />
+        <attr name="specialKeyBackground" format="color|reference" />
+        <attr name="specialKeyTextColor" format="color|reference" />
+    </declare-styleable>
+</resources>

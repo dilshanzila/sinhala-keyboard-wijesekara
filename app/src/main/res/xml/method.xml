@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.dilshanzila.keyboard.SettingsActivity"
+    android:supportsFullscreenMode="false">
+    <subtype
+        android:label="@string/subtype_sinhala"
+        android:languageTag="si-LK"
+        android:imeSubtypeLocale="si_LK"
+        android:imeSubtypeMode="keyboard" />
+</input-method>

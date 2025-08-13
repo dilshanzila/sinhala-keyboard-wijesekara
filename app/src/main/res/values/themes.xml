@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.SinhalaIME" parent="Theme.Material3.DayNight">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@android:color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <style name="Theme.SinhalaIME.DayNight" parent="Theme.SinhalaIME" />
+
+    <!-- Keyboard specific styles -->
+    <style name="KeyboardTheme">
+        <item name="keyboardBackground">@color/keyboard_background_light</item>
+        <item name="keyBackground">@color/key_background_light</item>
+        <item name="keyBackgroundPressed">@color/key_background_pressed_light</item>
+        <item name="keyTextColor">@color/key_text_light</item>
+        <item name="specialKeyBackground">@color/special_key_background_light</item>
+        <item name="specialKeyTextColor">@color/special_key_text_light</item>
+    </style>
+</resources>
